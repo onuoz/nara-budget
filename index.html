@@ -1205,7 +1205,8 @@ function renderWords(){
 }
 
 // ---------- tools ----------
-function saveBlob(b,name){const u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),5000)}
+let dlP=null;const getDL=()=>dlP||(dlP=(window.claude&&typeof window.claude.use==='function')?Promise.resolve(window.claude.use('downloads')).catch(()=>null):Promise.resolve(null));getDL();
+async function saveBlob(b,name){const d=await getDL();if(d){try{await d.save({filename:name,data:b})}catch(e){}return}const u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),5000)}
 const embedCode=()=>`<iframe src="${SITE}?embed=1" width="100%" height="900" style="border:0" title="${L('나라살림 한눈에','Budgets at a Glance')}" loading="lazy"></iframe>`;
 function renderTools(){
  $('tlTitle').textContent=L('🧰 가져다 쓰기','🧰 Use the data');
