@@ -6,21 +6,21 @@
 <title>나라살림 한눈에 | 대한민국 예산을 그래프로</title>
 <meta name="description" content="2027년 나라 예산 825조원이 어디에 쓰이는지 그래프로 한눈에 봐요. 분야별 예산, 내 세금 계산기, 국가채무, 2017년부터의 변화, 미국·일본·싱가포르 비교까지.">
 <meta name="theme-color" content="#0b3b8f">
-<link rel="canonical" href="https://jayjunhyoung-crypto.github.io/nara-budget/">
+<link rel="canonical" href="https://onuoz.github.io/nara-budget/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="나라살림 한눈에">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:url" content="https://jayjunhyoung-crypto.github.io/nara-budget/">
+<meta property="og:url" content="https://onuoz.github.io/nara-budget/">
 <meta property="og:title" content="나라살림 한눈에 | 2027년 825조원, 어디에 쓰일까?">
 <meta property="og:description" content="2027년 나라 예산 825조원이 어디에 쓰이는지 그래프로 한눈에 봐요. 분야별 예산, 내 세금 계산기, 국가채무, 2017년부터의 변화, 미국·일본·싱가포르 비교까지.">
-<meta property="og:image" content="https://jayjunhyoung-crypto.github.io/nara-budget/og.png">
+<meta property="og:image" content="https://onuoz.github.io/nara-budget/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="나라살림 한눈에, 2027년 나라살림 825조원 어디에 쓰일까">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="나라살림 한눈에 | 2027년 825조원, 어디에 쓰일까?">
 <meta name="twitter:description" content="2027년 나라 예산 825조원이 어디에 쓰이는지 그래프로 한눈에 봐요. 분야별 예산, 내 세금 계산기, 국가채무, 2017년부터의 변화, 미국·일본·싱가포르 비교까지.">
-<meta name="twitter:image" content="https://jayjunhyoung-crypto.github.io/nara-budget/og.png">
+<meta name="twitter:image" content="https://onuoz.github.io/nara-budget/og.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%230b3b8f%27%2F%3E%3Cpath%20d%3D%27M12%2030L32%2013L52%2030Z%27%20fill%3D%27%23fff%27%2F%3E%3Crect%20x%3D%2717%27%20y%3D%2732%27%20width%3D%2714%27%20height%3D%2720%27%20rx%3D%272%27%20fill%3D%27%23fff%27%2F%3E%3Crect%20x%3D%2733%27%20y%3D%2732%27%20width%3D%2714%27%20height%3D%279%27%20rx%3D%272%27%20fill%3D%27%238fb4ff%27%2F%3E%3Crect%20x%3D%2733%27%20y%3D%2743%27%20width%3D%2714%27%20height%3D%279%27%20rx%3D%272%27%20fill%3D%27%23ee4b54%27%2F%3E%3C%2Fsvg%3E">
@@ -780,7 +780,7 @@ function applyStatic(){
  $('gapsBody').innerHTML=[[L('본예산 기준','Main budget'),L('연초에 확정된 예산이에요. 추경과 실제 쓴 돈(결산)은 따로 나와요.','The budget passed before the year starts. Supplementary budgets and actual spending come later.')],[L('겹치는 금액','Overlaps'),L('R&D가 다른 분야와 일부 겹쳐서 12개 분야를 더하면 총지출보다 조금 커요.','R&D overlaps other sectors, so the 12 sectors add up to a bit more than the total.')],[L('연도별 기준','Basis by year'),L('2026~2027년은 군인연금을 국방에 넣은 새 기준이고, 2017~2025년은 그해 기준이에요. 나랏빚은 2025년까지 실제(결산), 그 뒤는 예상이에요.','2026 and 2027 use the new basis with military pensions in defense; 2017 to 2025 use each year’s own basis. Debt is actual through 2025 and estimated after.')],[L('아직 없는 것','Not here yet'),L('사업별 세부 예산, 지자체·교육청 예산, 국정원처럼 공개되지 않는 예산이에요.','Program-level detail, local and education-office budgets, and classified budgets such as the spy agency’s.')]].map(([a,b])=>`<div><b>${a}</b><p>${b}</p></div>`).join('');
  $('srcs').innerHTML=[[L('2027 확정 예산과 분야별 금액','2027 final budget by sector'),[['보도','https://m.news.nate.com/view/20261202n39080'],['분야별 보도','https://www.1gan.co.kr/news/articleView.html?idxno=428847']]],[L('2027 정부안과 2026 본예산 분야별 금액','2027 proposal and 2026 budget by sector'),[['표','https://www.fnnews.com/news/202609011144383224'],['정책브리핑','https://www.korea.kr/briefing/policyBriefingView.do?newsId=148970973']]],[L('연도별 총지출','Total spending by year'),[['2017, 2023','https://sgsg.hankyung.com/article/2023010658781'],['2018~2022','https://www.newsis.com/view/NISX20220820_0001984787'],['2024','https://m.korea.kr/multi/visualNewsView.do?newsId=148933404'],['2025','https://www.newsis.com/view/NISX20241210_0002990918'],['2026','https://www.nocutnews.co.kr/news/6437282']]],[L('2017~2025 분야별 금액','Sectors 2017 to 2025'),[['NABO Focus 29','https://www.nabo.go.kr/board/file/down.do?fid=33316469'],[L('2024 대한민국 재정','Public Finance 2024'),'https://www.shinkim.com/newsletter/2024/GA/2024_vol238/links/2024_vol238_207.pdf'],['2025','https://files-scs.pstatic.net/2025/11/15/4YiRwAzHO0/2026%EB%85%84%EB%8F%84%20%EC%98%88%EC%82%B0%EC%95%88%20%EA%B2%80%ED%86%A0%EB%B3%B4%EA%B3%A0(%EC%9A%94%EC%95%BD).pdf']]],[L('국가채무','National debt'),[['2027','https://www.newswhoplus.com/news/articleView.html?idxno=76110'],['2026','https://eiec.kdi.re.kr/policy/domesticView.do?ac=0000203663'],[L('2017~2024 e-나라지표','2017 to 2024 e-Nara index'),'https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?stts_cd=F015401'],[L('2025 결산','2025 settlement'),'https://www.newsis.com/view/NISX20260406_0003578503']]],[L('인구와 원자료','Population & raw data'),[[L('주민등록 인구','Resident population'),'https://jumin.mois.go.kr/etcStatUpDown.do'],[L('열린재정','Open Fiscal Data'),'https://www.openfiscaldata.go.kr'],[L('국회예산정책처','NABO'),'https://www.nabo.go.kr']]]].map(([t,ls])=>`<li>${t} (${ls.map(([a,u])=>`<a href="${u}">${a}</a>`).join(', ')})</li>`).join('');
  $('shBack').textContent=L('‹ 전체 예산으로','‹ Back to overview');
- $('foot').innerHTML=esc(L('공개 자료로 만든 비공식 페이지예요. 2026년 12월 15일 기준. 환율은 2026년 12월 4일 기준 (1달러 1,321원, 100엔 820.9원, 1싱가포르달러 1,020.5원).','Unofficial page built from public data, as of Dec 15, 2026. Exchange rates as of Dec 4, 2026 ($1 = ₩1,321, ¥100 = ₩820.9, S$1 = ₩1,020.5).'))+` <a href="https://github.com/jayjunhyoung-crypto/nara-budget/issues">${L('틀린 숫자 제보하기','Report a wrong number')}</a>`;
+ $('foot').innerHTML=esc(L('공개 자료로 만든 비공식 페이지예요. 2026년 12월 15일 기준. 환율은 2026년 12월 4일 기준 (1달러 1,321원, 100엔 820.9원, 1싱가포르달러 1,020.5원).','Unofficial page built from public data, as of Dec 15, 2026. Exchange rates as of Dec 4, 2026 ($1 = ₩1,321, ¥100 = ₩820.9, S$1 = ₩1,020.5).'))+` <a href="https://github.com/onuoz/nara-budget/issues">${L('틀린 숫자 제보하기','Report a wrong number')}</a>`;
 }
 
 // ---------- hero ----------
@@ -1063,7 +1063,7 @@ if(SB_URL){const io=new IntersectionObserver(es=>{if(es.some(x=>x.isIntersecting
 
 
 // ---------- glossary ----------
-const SITE='https://jayjunhyoung-crypto.github.io/nara-budget/';
+const SITE='https://onuoz.github.io/nara-budget/';
 const TERMS={
  bon:['본예산','Main budget','해가 시작되기 전에 국회가 확정한 그해 첫 예산이에요.','The budget the National Assembly passes before the year begins.'],
  chu:['추경','Supplementary budget','추가경정예산의 줄임말이에요. 한 해 도중에 돈이 더 필요하면 국회 승인을 받아 예산을 늘리거나 고쳐요.','When more money is needed partway through the year, the government revises the budget with the Assembly’s approval.'],

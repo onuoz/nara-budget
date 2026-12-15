@@ -2,7 +2,7 @@
 
 대한민국 나라 예산이 어디에 쓰이는지 그래프로 한눈에 보는 비공식 사이트예요.
 
-**사이트** https://jayjunhyoung-crypto.github.io/nara-budget/
+**사이트** https://onuoz.github.io/nara-budget/
 
 ## 볼 수 있는 것
 
@@ -17,4 +17,4 @@
 
 국회예산정책처, 기획예산처·재정경제부 보도자료, e-나라지표, 행정안전부 주민등록 인구통계, 미국 CBO, 일본 재무성, 싱가포르 재무부 자료를 썼어요. 항목별 출처는 사이트 안 "출처" 칸에 링크로 달려 있어요.
 
-정부 공식 사이트가 아니에요. 숫자가 틀렸거나 더 정확한 자료를 알고 있으면 [이슈](https://github.com/jayjunhyoung-crypto/nara-budget/issues)로 알려 주세요.
+정부 공식 사이트가 아니에요. 숫자가 틀렸거나 더 정확한 자료를 알고 있으면 [이슈](https://github.com/onuoz/nara-budget/issues)로 알려 주세요.
